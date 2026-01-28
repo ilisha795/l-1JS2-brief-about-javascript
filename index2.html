@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="time"> </h1>
+    <h1 id="message"> </h1>
+
+    <button onclick="myFunction()">
+        Click here to show the time!
+    </button>
+
+    <script>
+        // var d = new Date().getHours()
+        // var m = new Date().getMinutes()
+
+        // document.getElementById("time").innerHTML = "The current time is " + d + ":" + m
+
+        function myFunction() {
+            var greeting
+            var time = new Date().getHours()
+            var minutes = new Date().getMinutes()
+
+            if (time < 10) {
+                greeting = "Good Morning"
+                document.body.style.backgroundColor = "lightyellow"
+            }
+
+            else if (time < 15) {
+                greeting = "Good Afternoon"
+                document.body.style.background = "lightblue"
+            }
+
+            else if (time < 19) {
+                greeting = "Good Evening"
+                document.body.style.background = "orange"
+                document.body.style.color = "#fff9e7 "
+            }
+
+            else {
+                greeting = "Good Night"
+                document.body.style.background = "darkblue"
+                document.body.style.color = "white"
+            }
+
+            document.getElementById("time").innerHTML = "Current Time is " + time + ":" + minutes
+            document.getElementById("greeting").innerHTML = greeting
+        }
+    </script>
+</body>
+
+</html>
